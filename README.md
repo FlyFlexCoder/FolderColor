@@ -13,7 +13,7 @@ Created with care by **FLYFLEX**.
 ![Package](https://img.shields.io/badge/Package-MSIX%20%2B%20EXE-6f42c1)
 ![License](https://img.shields.io/badge/License-Proprietary-orange)
 
-[**Download**](https://github.com/REPLACE_WITH_GITHUB_OWNER/FolderColor/releases/latest) · [Report a bug](https://github.com/REPLACE_WITH_GITHUB_OWNER/FolderColor/issues) · [License](FolderColor-License.txt)
+[**Download**](https://github.com/FlyFlex/FolderColor/releases/latest) · [Report a bug](https://github.com/FlyFlex/FolderColor/issues) · [License](FolderColor-License.txt)
 
 <!-- Add screenshots to the repository (for example, in assets/screenshots/) and replace this comment with:
 <img src="assets/screenshots/foldercolor-main.png" alt="FolderColor customizer window" width="720">
@@ -191,7 +191,7 @@ FolderColor is an independent Windows utility project. Windows, Microsoft, Visua
 </div>
 
 <!-- MAINTAINER CHECKLIST BEFORE PUBLISHING
-- Replace every REPLACE_WITH_GITHUB_OWNER occurrence with the actual GitHub account or organization.
+- Replace every FlyFlex occurrence with the actual GitHub account or organization.
 - Add real screenshots under assets/screenshots/ and update the Screenshots section.
 - Ensure FolderColor-License.txt has no [YOUR NAME / COPYRIGHT HOLDER] or [YOUR CONTACT EMAIL OR PROJECT WEBSITE] placeholders.
 - Verify the exact Windows versions supported by the release.
