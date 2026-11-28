@@ -68,7 +68,7 @@ Windows 10 compatibility has not been confirmed. Other Windows versions, ARM dev
 
 ## Download and installation
 
-1. Open the **[Releases](https://github.com/REPLACE_WITH_GITHUB_OWNER/FolderColor/releases)** page.
+1. Open the **[Releases](https://github.com/FlyFlex/FolderColor/releases)** page.
 2. Download the latest `FolderColor-Setup.exe` release asset from the official repository.
 3. Run the installer. Windows may ask for administrator approval through User Account Control (UAC).
 4. Read the FolderColor End User License Agreement and select **I accept the agreement** to continue.
@@ -167,7 +167,7 @@ For permission requests, contact the creator through the repository's GitHub iss
 
 Found a bug or have an idea for an improvement?
 
-1. Check the existing [GitHub issues](https://github.com/REPLACE_WITH_GITHUB_OWNER/FolderColor/issues).
+1. Check the existing [GitHub issues](https://github.com/FlyFlex/FolderColor/issues).
 2. Open a new issue with a clear title and reproduction steps.
 3. Include your Windows version, FolderColor release version and relevant error messages.
 4. Attach screenshots only when they do not expose personal files, usernames or other private information.
