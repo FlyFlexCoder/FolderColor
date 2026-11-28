@@ -1,0 +1,89 @@
+FOLDERCOLOR
+END USER LICENSE AGREEMENT (EULA)
+
+Copyright (c) 2026 [FlyFlex / COPYRIGHT HOLDER]. All rights reserved.
+
+IMPORTANT: PLEASE READ THIS AGREEMENT CAREFULLY BEFORE INSTALLING OR USING FOLDERCOLOR. BY SELECTING “I ACCEPT THE AGREEMENT” AND CONTINUING WITH THE INSTALLATION, YOU AGREE TO BE BOUND BY THESE TERMS. IF YOU DO NOT AGREE, SELECT “I DO NOT ACCEPT THE AGREEMENT” AND DO NOT INSTALL OR USE THE SOFTWARE.
+
+1. DEFINITIONS
+
+“Software” means FolderColor, including its installer, application files, user interface, icons, documentation, and any updates supplied by the copyright holder. “You” means the individual or organization installing or using the Software. “Copyright Holder” means the person or entity identified in the copyright notice above.
+
+2. LICENSE GRANT
+
+Subject to your compliance with this Agreement, the Copyright Holder grants you a limited, non-exclusive, non-transferable license to install and use the Software on Windows devices that you own or are authorized to administer. You may use the Software for personal or business purposes. This license is provided at no charge unless a separate written notice says otherwise.
+
+3. OWNERSHIP AND COPYRIGHT
+
+The Software is licensed, not sold. The Software and all associated intellectual property rights, including its design, source code, artwork, icons, names, and documentation, remain the property of their respective rights holders. This Agreement does not transfer ownership of any intellectual property to you.
+
+You must not remove or alter copyright notices, trademarks, attribution notices, or other proprietary notices included with the Software.
+
+4. PERMITTED USE
+
+You may install and run the Software for its intended purpose. You may make a reasonable backup copy of the installer for your own use. You may share an unmodified copy of the original installer with others, provided that you include all files and notices supplied with it, do not charge a fee for the Software itself, and do not imply that you are its author or official publisher.
+
+5. RESTRICTIONS
+
+Except where applicable law expressly permits otherwise, you must not:
+
+- modify, adapt, translate, or create derivative versions of the Software for distribution;
+- reverse engineer, decompile, or disassemble the Software;
+- remove, obscure, or change copyright, trademark, or attribution notices;
+- redistribute a modified installer or package as an official FolderColor release;
+- use the Software in a way that violates applicable law or infringes another party’s rights;
+- use the FolderColor name, logo, or branding to suggest endorsement or official affiliation without written permission.
+
+Nothing in this Agreement limits rights that cannot legally be excluded under the laws applicable to you.
+
+6. UPDATES AND CHANGES
+
+The Copyright Holder may provide updates, fixes, or new versions. Updates may be subject to this Agreement or to additional terms presented with the update. The Copyright Holder is not required to provide updates, technical support, maintenance, or continued availability of the Software.
+
+7. THIRD-PARTY COMPONENTS
+
+The Software may rely on Windows features or include components developed by third parties. Those components remain subject to their own licenses and terms. This Agreement does not replace or override any third-party license. Where a third-party license grants you additional rights, those rights remain unaffected.
+
+8. SECURITY AND SYSTEM CHANGES
+
+FolderColor may register or change folder icon resources, application files, or Windows integration settings in order to provide its intended features. You are responsible for ensuring that you have permission to make changes to the Windows device on which you install the Software. You should keep backups of important data and use the Software only on supported systems.
+
+The installer may request Windows administrator approval for actions that require elevated permissions, such as trusting the package certificate. You should proceed only when you trust the source of the installer and understand the permissions being requested.
+
+9. PRIVACY
+
+This Agreement does not grant the Copyright Holder permission to access your personal files or collect personal information. Any data handling, diagnostics, online services, or telemetry actually included in a particular release must be described separately in that release’s privacy notice. You should review the documentation accompanying the version you install.
+
+10. DISCLAIMER OF WARRANTY
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE SOFTWARE IS PROVIDED “AS IS” AND “AS AVAILABLE”, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, WHETHER EXPRESS, IMPLIED, OR STATUTORY. THIS INCLUDES, WITHOUT LIMITATION, IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT.
+
+THE COPYRIGHT HOLDER DOES NOT WARRANT THAT THE SOFTWARE WILL BE ERROR-FREE, UNINTERRUPTED, COMPATIBLE WITH EVERY WINDOWS CONFIGURATION, OR THAT ALL DEFECTS WILL BE CORRECTED.
+
+11. LIMITATION OF LIABILITY
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE COPYRIGHT HOLDER SHALL NOT BE LIABLE FOR INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, PUNITIVE, OR CONSEQUENTIAL DAMAGES, OR FOR LOSS OF DATA, PROFITS, USE, OR GOODWILL, ARISING OUT OF OR IN CONNECTION WITH THE INSTALLATION OR USE OF THE SOFTWARE.
+
+Nothing in this Agreement excludes or limits liability that cannot lawfully be excluded or limited under applicable law. If mandatory consumer-protection rules apply, those rules take precedence over any conflicting provision of this Agreement.
+
+12. TERMINATION
+
+This license remains in effect until terminated. It will terminate automatically if you materially breach this Agreement. Upon termination, you must stop using the Software and delete copies in your possession. Sections concerning ownership, restrictions, disclaimers, limitation of liability, and interpretation will continue to apply to the extent permitted by law.
+
+13. EXPORT AND LEGAL COMPLIANCE
+
+You are responsible for complying with laws and regulations applicable to your use, transfer, or distribution of the Software. You must not use the Software for an unlawful purpose.
+
+14. ENTIRE AGREEMENT AND SEVERABILITY
+
+This Agreement is the entire agreement between you and the Copyright Holder concerning your use of the Software, unless a separate written agreement applies. If any provision is found unenforceable, the remaining provisions will remain in effect to the extent permitted by law.
+
+15. CONTACT
+
+For questions about this Agreement, permissions, or the Software, contact:
+[YOUR CONTACT EMAIL OR PROJECT WEBSITE]
+
+---
+
+FOLDERCOLOR — END OF LICENSE AGREEMENT
+2026 Flyflex corporation__
