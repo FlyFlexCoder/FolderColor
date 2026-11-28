@@ -43,16 +43,18 @@ FolderColor combines a Windows Explorer context-menu integration with a compact 
 
 > **Note:** The exact appearance of context-menu entries and folder icons can vary with the Windows version, Explorer settings and icon cache.
 
+
 ## Screenshots
 
-Screenshots will be added here when the release images are available.
+### Main Interface
+![Flodify Interface](https://raw.githubusercontent.com/pacomebufquin-coder/Foldify/images/image_2026-11-28_011433991.png)
 
-<!-- Suggested screenshots:
-1. Main FolderColor window
-2. Colour presets and custom HEX selection
-3. A File Explorer folder context menu showing "Choose Icon"
-4. A collection of customized folders
--->
+### Folder Customization
+![Custom Folder](https://raw.githubusercontent.com/pacomebufquin-coder/Foldify/images/image_2026-11-28_011538438.png)
+
+### Color Presets
+![Color Presets](https://raw.githubusercontent.com/pacomebufquin-coder/Foldify/images/image_2026-11-28_011754599.png)
+
 
 ## System requirements
 
