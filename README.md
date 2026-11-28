@@ -45,6 +45,8 @@ FolderColor combines a Windows Explorer context-menu integration with a compact 
 
 ### Main Interface
 
+<img width="1692" height="657" alt="image" src="https://github.com/user-attachments/assets/847ead48-27ef-46b5-9981-189efde73750" />
+
 ![FolderColor Main Interface](https://raw.githubusercontent.com/pacomebufquin-coder/Foldify/images/image_2026-11-28_011433991.png)
 
 ### Folder Customization
