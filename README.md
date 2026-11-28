@@ -8,12 +8,10 @@
 
 Created with care by **FLYFLEX**.
 
-![Platform](https://img.shields.io/badge/Platform-Windows%2011-0078D4?logo=windows&logoColor=white)
-![Architecture](https://img.shields.io/badge/Architecture-x64-blue)
-![Package](https://img.shields.io/badge/Package-MSIX%20%2B%20EXE-6f42c1)
-![License](https://img.shields.io/badge/License-Proprietary-orange)
+· [**Download**](https://github.com/pacomebufquin-coder/Foldify/releases/tag/Release_V1.2.5.8) 
+· [Report a bug](https://github.com/pacomebufquin-coder/Foldify/issues) 
+· [License](https://github.com/pacomebufquin-coder/Foldify/blob/main/FolderColor-License.txt)
 
-[**Download**](https://github.com/pacomebufquin-coder/Foldify/releases/tag/Release_V1.2.5.8) · [Report a bug](https://github.com/pacomebufquin-coder/Foldify/issues) · [License](https://github.com/pacomebufquin-coder/Foldify/blob/main/FolderColor-License.txt)
 
 <!-- Add screenshots to the repository (for example, in assets/screenshots/) and replace this comment with:
 <img src="assets/screenshots/foldercolor-main.png" alt="FolderColor customizer window" width="720">
@@ -45,14 +43,17 @@ FolderColor combines a Windows Explorer context-menu integration with a compact 
 
 ## Screenshots
 
-Screenshots will be added here when the release images are available.
+### Main Interface
 
-<!-- Suggested screenshots:
-1. Main FolderColor window
-2. Colour presets and custom HEX selection
-3. A File Explorer folder context menu showing "Choose Icon"
-4. A collection of customized folders
--->
+![FolderColor Main Interface](https://raw.githubusercontent.com/pacomebufquin-coder/Foldify/images/image_2026-11-28_011433991.png)
+
+### Folder Customization
+
+![Folder Customization](https://raw.githubusercontent.com/pacomebufquin-coder/Foldify/images/image_2026-11-28_011538438.png)
+
+### Color Presets
+
+![FolderColor Color Presets](https://raw.githubusercontent.com/pacomebufquin-coder/Foldify/images/image_2026-11-28_011754599.png)
 
 ## System requirements
 
