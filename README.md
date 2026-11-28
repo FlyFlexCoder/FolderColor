@@ -58,6 +58,7 @@ FolderColor combines a Windows Explorer context-menu integration with a compact 
 
 <img width="1412" height="265" alt="Screenshot 2026-11-28 140707" src="https://github.com/user-attachments/assets/01eccd5d-6500-4175-b9aa-8daf0007e179" />
 
+And more...
 
 ## System requirements
 
