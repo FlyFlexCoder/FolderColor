@@ -1,6 +1,9 @@
 <div align="center">
 
-# FolderColor
+## FolderColor
+
+<img width="1080" height="409" alt="iconAppli png" src="https://github.com/user-attachments/assets/6f923a5c-791f-441d-ba09-78819abe17c8" />
+
 
 ### Give every folder its own identity.
 
@@ -13,7 +16,7 @@ Created with care by **FLYFLEX**.
 ![Package](https://img.shields.io/badge/Package-MSIX%20%2B%20EXE-6f42c1)
 ![License](https://img.shields.io/badge/License-Proprietary-orange)
 
-[**Download**](https://github.com/FlyFlex/FolderColor/releases/latest) · [Report a bug](https://github.com/FlyFlex/FolderColor/issues) · [License](FolderColor-License.txt)
+[**Download**](https://github.com/FlyFlex/FolderColor/releases/latest) · [Report a bug](https://github.com/pacomebufquin-coder/Foldify/issues/1) · [License](FolderColor-License.txt)
 
 <!-- Add screenshots to the repository (for example, in assets/screenshots/) and replace this comment with:
 <img src="assets/screenshots/foldercolor-main.png" alt="FolderColor customizer window" width="720">
