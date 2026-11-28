@@ -1,8 +1,6 @@
 <div align="center">
 
-## FolderColor
-
-<img width="1080" height="409" alt="iconAppli png" src="https://github.com/user-attachments/assets/6f923a5c-791f-441d-ba09-78819abe17c8" />
+#### FolderColor
 
 
 ### Give every folder its own identity.
@@ -18,11 +16,10 @@ Created with care by **FLYFLEX**.
 
 [**Download**](https://github.com/FlyFlex/FolderColor/releases/latest) · [Report a bug](https://github.com/pacomebufquin-coder/Foldify/issues/1) · [License](FolderColor-License.txt)
 
-<!-- Add screenshots to the repository (for example, in assets/screenshots/) and replace this comment with:
-<img src="assets/screenshots/foldercolor-main.png" alt="FolderColor customizer window" width="720">
--->
+<img width="540" height="204" alt="iconAppli png" src="https://github.com/user-attachments/assets/f4e4257c-b185-4323-937d-474754224ca2" />
 
 </div>
+
 
 ---
 
