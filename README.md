@@ -1,5 +1,7 @@
 <div align="center">
 
+<img width="800" height="300" alt="iconAppli png" src="https://github.com/user-attachments/assets/2da848a9-3c45-4f24-a4e5-f3ceeefeb4d0" />
+
 # FolderColor
 
 ### Give every folder its own identity.
