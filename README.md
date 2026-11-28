@@ -6,6 +6,15 @@
 
 ### Give every folder its own identity.
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-0078D4?style=for-the-badge&logo=windows&logoColor=white" />
+  <img src="https://img.shields.io/badge/Language-C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" />
+  <img src="https://img.shields.io/badge/Framework-.NET%20%7C%20WPF-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
+  <img src="https://img.shields.io/badge/Installer-Windows%20Setup-0078D4?style=for-the-badge&logo=windows&logoColor=white" />
+  <img src="https://img.shields.io/badge/Release-v1.2.5.8-brightgreen?style=for-the-badge&logo=github" />
+</p>
+
+
 **A Windows desktop utility for customizing folder icons directly from File Explorer.**
 
 Created with care by **FLYFLEX**.
