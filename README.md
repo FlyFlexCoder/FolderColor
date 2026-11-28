@@ -13,7 +13,7 @@ Created with care by **FLYFLEX**.
 ![Package](https://img.shields.io/badge/Package-MSIX%20%2B%20EXE-6f42c1)
 ![License](https://img.shields.io/badge/License-Proprietary-orange)
 
-[**Download**](https://github.com/pacomebufquin-coder/Foldify/releases/tag/Release_V1.2.5.8) · [Report a bug](https://github.com/FlyFlex/FolderColor/issues) · [License](FolderColor-License.txt)
+[**Download**](https://github.com/pacomebufquin-coder/Foldify/releases/tag/Release_V1.2.5.8) · [Report a bug](https://github.com/FlyFlex/FolderColor/issues) · [License](https://github.com/pacomebufquin-coder/Foldify/blob/main/FolderColor-License.txt)
 
 <!-- Add screenshots to the repository (for example, in assets/screenshots/) and replace this comment with:
 <img src="assets/screenshots/foldercolor-main.png" alt="FolderColor customizer window" width="720">
