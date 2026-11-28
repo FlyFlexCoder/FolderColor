@@ -6,7 +6,6 @@
 
 ### Give every folder its own identity.
 
-
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?style=flat&logo=windows&logoColor=white&labelColor=252A34&color=0078D4&logoWidth=14" />
   <img src="https://img.shields.io/badge/Language-C%23-239120?style=flat&logo=csharp&logoColor=white&labelColor=252A34&color=239120" />
@@ -14,7 +13,6 @@
   <img src="https://img.shields.io/badge/Installer-MSIX-0078D4?style=flat&logo=windows&logoColor=white&labelColor=252A34&color=0078D4" />
   <img src="https://img.shields.io/badge/Release-v1.2.5.8-16A36A?style=flat&logo=github&logoColor=white&labelColor=252A34&color=16A36A" />
 </p>
-
 
 
 **A Windows desktop utility for customizing folder icons directly from File Explorer.**
