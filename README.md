@@ -45,7 +45,8 @@ FolderColor combines a Windows Explorer context-menu integration with a compact 
 
 ### Main Interface
 
-<img width="1692" height="657" alt="image" src="https://github.com/user-attachments/assets/847ead48-27ef-46b5-9981-189efde73750" />
+<img width="417" height="642" alt="Screenshot 2026-11-28 135745" src="https://github.com/user-attachments/assets/74485f4b-4a3c-48ef-b8a7-8e0195829931" />
+
 
 ![FolderColor Main Interface](https://raw.githubusercontent.com/pacomebufquin-coder/Foldify/images/image_2026-11-28_011433991.png)
 
@@ -55,7 +56,8 @@ FolderColor combines a Windows Explorer context-menu integration with a compact 
 
 ### Color Presets
 
-![FolderColor Color Presets](https://raw.githubusercontent.com/pacomebufquin-coder/Foldify/images/image_2026-11-28_011754599.png)
+<img width="1412" height="265" alt="Screenshot 2026-11-28 140707" src="https://github.com/user-attachments/assets/01eccd5d-6500-4175-b9aa-8daf0007e179" />
+
 
 ## System requirements
 
