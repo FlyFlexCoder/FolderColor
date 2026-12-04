@@ -93,8 +93,8 @@ Windows 10 compatibility has not been confirmed. Other Windows versions, ARM dev
 6. Complete the installation. The MSIX application is installed for the Windows account running the installer.
 7. In File Explorer, right-click a folder and select **Choose Icon**. Depending on the Windows context-menu layout, the entry may be inside **Show more options**.
 
-> [!WARNING]
-> THE END OF THE RELEASE v1.2.5.8 IS JANUARY 2027!
+> [!CAUTION]
+> End of support for v1.2.5.8 is scheduled for January 2027!
 ### Important certificate notice
 
 The current installer imports FolderColor's self-signed certificate into the computer's **Local Machine\TrustedPeople** certificate store. This is a machine-wide trust change and requires administrator permission. Only install the certificate when you have obtained the installer and certificate from a source you trust. Do not install certificates from unknown or unofficial copies of FolderColor.
