@@ -7,7 +7,7 @@
 ### Give every folder its own identity.
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?style=flat&logo=windows&logoColor=white&labelColor=252A34&color=0078D4&logoWidth=14" />
+  <img src="https://img.shields.io/badge/Windows-11-0078D4?style=flat&logo=windows&logoColor=white&labelColor=252A34&color=0078D4&logoWidth=14" />
   <img src="https://img.shields.io/badge/Language-C%23-239120?style=flat&logo=csharp&logoColor=white&labelColor=252A34&color=239120" />
   <img src="https://img.shields.io/badge/Framework-.NET%20%7C%20WPF-512BD4?style=flat&logo=dotnet&logoColor=white&labelColor=252A34&color=512BD4" />
   <img src="https://img.shields.io/badge/Installer-MSIX-0078D4?style=flat&logo=windows&logoColor=white&labelColor=252A34&color=0078D4" />
