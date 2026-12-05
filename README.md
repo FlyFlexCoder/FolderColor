@@ -7,11 +7,11 @@
 ### Give every folder its own identity.
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Windows-11-0078D4?style=flat&logo=windows&logoColor=white&labelColor=252A34&color=0078D4&logoWidth=14" />
-  <img src="https://img.shields.io/badge/Language-C%23-239120?style=flat&logo=csharp&logoColor=white&labelColor=252A34&color=239120" />
-  <img src="https://img.shields.io/badge/Framework-.NET%20%7C%20WPF-512BD4?style=flat&logo=dotnet&logoColor=white&labelColor=252A34&color=512BD4" />
-  <img src="https://img.shields.io/badge/Installer-MSIX-0078D4?style=flat&logo=windows&logoColor=white&labelColor=252A34&color=0078D4" />
-  <img src="https://img.shields.io/badge/Release-v1.2.5.8-16A36A?style=flat&logo=github&logoColor=white&labelColor=252A34&color=16A36A" />
+  ![Windows 11](https://img.shields.io/badge/Windows-11-0078D6?style=flat&logo=windows&logoColor=white)
+![Langage C#](https://img.shields.io/badge/Langage-C%23-239120?style=flat&logo=csharp&logoColor=white)
+![.NET WPF](https://img.shields.io/badge/.NET-WPF-512BD4?style=flat&logo=dotnet&logoColor=white)
+![Installer MSIX](https://img.shields.io/badge/Installer-MSIX-4A90E2?style=flat)
+![Release v1.2.5.8](https://img.shields.io/badge/Release-v1.2.5.8-2EA44F?style=flat&logo=github&logoColor=white)
 </p>
 
 
