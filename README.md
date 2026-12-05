@@ -6,13 +6,13 @@
 
 ### Give every folder its own identity.
 
-<p align="center">
-  ![Windows 11](https://img.shields.io/badge/Windows-11-0078D6?style=flat&logo=windows&logoColor=white)
+
+![Windows 11](https://img.shields.io/badge/Windows-11-0078D6?style=flat&logo=windows&logoColor=white)
 ![Langage C#](https://img.shields.io/badge/Langage-C%23-239120?style=flat&logo=csharp&logoColor=white)
 ![.NET WPF](https://img.shields.io/badge/.NET-WPF-512BD4?style=flat&logo=dotnet&logoColor=white)
 ![Installer MSIX](https://img.shields.io/badge/Installer-MSIX-4A90E2?style=flat)
 ![Release v1.2.5.8](https://img.shields.io/badge/Release-v1.2.5.8-2EA44F?style=flat&logo=github&logoColor=white)
-</p>
+
 
 
 **A Windows desktop utility for customizing folder icons directly from File Explorer.**
